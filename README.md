@@ -1,16 +1,29 @@
-## Hi there 👋
+# 鼎霖科技 · Dinglin Tech
 
-<!--
-**118BlueDragon/118BlueDragon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+门店经营数字化 · 内容运营 · 智能体协作 · 量化研究
 
-Here are some ideas to get you started:
+面向真实业务的轻量技术底座：能落地、能维护、不堆概念。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 业务方向
+
+| 方向 | 做什么 | 状态 |
+| --- | --- | --- |
+| 门店经营 | 车辆进销存、客户跟进、经营看板 | 🟢 商业试运营 |
+| 内容运营 | 行业资讯聚合与每日更新 | 🟢 持续运营 |
+| 智能体协作 | 多模型任务分派与交付闸门 | 🟠 研发中 |
+| 量化研究 | 策略回测与信号复盘（本地执行） | ⚪ 暂停 |
+| 财务内控 | 本地台账、对账与月度报表 | 🔵 内部使用 |
+| 自动化验证 | 移动端自动化测试与设备编排 | 🟡 待接单 |
+
+## 状态说明
+
+🟢 商业试运营　🔵 内部使用　🟡 待接单　🟠 研发中　⚪ 暂停
+
+## 技术栈
+
+Python · SQLite · HTML/CSS · PowerShell · gh CLI
+
+## 说明
+
+- 这里只放能力概览，不含客户资料、私有项目与内部部署信息。
+- 各项目的版本与变更，以对应仓库的 README 为准。
